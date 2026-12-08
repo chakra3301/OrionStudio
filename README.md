@@ -30,7 +30,7 @@ Click the Dock’s search icon or press **⌘K** to open Studio’s Spotlight. S
 
 ## Orion
 
-[![R.O.S.I.E. dances in front of the chrome Orion wordmark](media/orion-hero.gif)](https://orion.orionterminal.app/)
+[![Orion wordmark from the site footer](media/orion-footer.webp)](https://orion.orionterminal.app/)
 
 **Code, terminal, and live preview in one workspace.** Open a project, edit files side by side, and run your dev server without leaving the editor. Ask for an inline edit, then review the diff in Git before keeping it.
 
@@ -42,7 +42,7 @@ Click the Dock’s search icon or press **⌘K** to open Studio’s Spotlight. S
 
 ## Archives 47
 
-[![S.U.K.I. waves in front of the chrome Archives 47 wordmark](media/archives-hero.gif)](https://archives.orionterminal.app/)
+[![Archives 47 wordmark from the site footer](media/archives-footer.webp)](https://archives.orionterminal.app/)
 
 **A personal archive for what you write and collect.** Keep notes, journal entries, mood boards, media, and databases in one local library on your Mac. Link related notes, see what links back to them, or ask a question that draws on your archive.
 
@@ -54,7 +54,7 @@ Click the Dock’s search icon or press **⌘K** to open Studio’s Spotlight. S
 
 ## XDESIGN
 
-[![MSHX cheers in front of the pink XDESIGN wordmark](media/xdesign-hero.gif)](https://xdesign.orionterminal.app/)
+[![XDESIGN wordmark from the site footer](media/xdesign-footer.webp)](https://xdesign.orionterminal.app/)
 
 **A visual workspace for design and motion.** Draw with vectors and type, edit images in layers, and connect screens into a prototype. Build decks in the same app, or stack and tune visual effects in FX Builder.
 
@@ -66,7 +66,7 @@ Click the Dock’s search icon or press **⌘K** to open Studio’s Spotlight. S
 
 ## EMP
 
-[![The Jester jumps in front of the red EMP wordmark](media/emp-hero.gif)](https://emp.orionterminal.app/)
+[![EMP wordmark from the site footer](media/emp-footer.webp)](https://emp.orionterminal.app/)
 
 **One workspace for the coding agents you already use.** Bring tools such as Claude Code, Codex, Hermes, and pi into a chat interface, start or schedule work, and follow each session as it runs. Take over in the agent’s terminal whenever you need to.
 
