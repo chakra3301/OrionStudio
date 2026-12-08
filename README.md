@@ -30,7 +30,7 @@ Click the Dock’s search icon or press **⌘K** to open Studio’s Spotlight. S
 
 ## Orion
 
-[![Orion’s standalone site artwork: R.O.S.I.E. in front of the chrome Orion wordmark](media/orion-hero.webp)](https://orion.orionterminal.app/)
+[![R.O.S.I.E. dances in front of the chrome Orion wordmark](media/orion-hero.gif)](https://orion.orionterminal.app/)
 
 **Code, terminal, and live preview in one workspace.** Open a project, edit files side by side, and run your dev server without leaving the editor. Ask for an inline edit, then review the diff in Git before keeping it.
 
@@ -42,7 +42,7 @@ Click the Dock’s search icon or press **⌘K** to open Studio’s Spotlight. S
 
 ## Archives 47
 
-[![Archives 47’s standalone site artwork: S.U.K.I. in front of the chrome Archives 47 wordmark](media/archives-hero.webp)](https://archives.orionterminal.app/)
+[![S.U.K.I. waves in front of the chrome Archives 47 wordmark](media/archives-hero.gif)](https://archives.orionterminal.app/)
 
 **A personal archive for what you write and collect.** Keep notes, journal entries, mood boards, media, and databases in one local library on your Mac. Link related notes, see what links back to them, or ask a question that draws on your archive.
 
@@ -54,7 +54,7 @@ Click the Dock’s search icon or press **⌘K** to open Studio’s Spotlight. S
 
 ## XDESIGN
 
-[![XDESIGN’s standalone site artwork: MSHX in front of the pink XDESIGN wordmark](media/xdesign-hero.webp)](https://xdesign.orionterminal.app/)
+[![MSHX cheers in front of the pink XDESIGN wordmark](media/xdesign-hero.gif)](https://xdesign.orionterminal.app/)
 
 **A visual workspace for design and motion.** Draw with vectors and type, edit images in layers, and connect screens into a prototype. Build decks in the same app, or stack and tune visual effects in FX Builder.
 
@@ -66,7 +66,7 @@ Click the Dock’s search icon or press **⌘K** to open Studio’s Spotlight. S
 
 ## EMP
 
-[![EMP’s standalone site artwork: the Jester in front of the red EMP wordmark](media/emp-hero.webp)](https://emp.orionterminal.app/)
+[![The Jester jumps in front of the red EMP wordmark](media/emp-hero.gif)](https://emp.orionterminal.app/)
 
 **One workspace for the coding agents you already use.** Bring tools such as Claude Code, Codex, Hermes, and pi into a chat interface, start or schedule work, and follow each session as it runs. Take over in the agent’s terminal whenever you need to.
 
