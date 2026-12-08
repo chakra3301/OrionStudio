@@ -2,9 +2,31 @@
 
 Orion Studio is a creative workstation for macOS. It brings together **Orion** for code, **Archives 47** for notes and research, and **XDESIGN** for visual work. All three also have standalone editions. **EMP** is a separate companion app for working with coding agents.
 
-[Studio website](https://orionterminal.app/) · [Build a plugin](https://github.com/chakra3301/OrionStudio-SDK) · [Release status](#availability)
+[Studio website](https://orionterminal.app/) · [How Studio works](#inside-orion-studio) · [Build a plugin](https://github.com/chakra3301/OrionStudio-SDK) · [Release status](#availability)
 
 **Explore the apps:** [Orion](#orion) · [Archives 47](#archives-47) · [XDESIGN](#xdesign) · [EMP](#emp)
+
+## Inside Orion Studio
+
+**One Mac app, with a desktop of its own.** Open tools from the Dock and keep them in movable windows. You can leave a reference visible while you work instead of switching back and forth between apps.
+
+![Orion Studio desktop with the Field Notes brief in Archives 47 on the left, its HTML open in Orion on the right, and the Studio Dock below](media/studio-workspace.webp)
+
+*Studio preview with a sample project: reading the brief and editing the site side by side.*
+
+### From a brief to a working page
+
+1. **Collect in Archives 47.** Start a brief, save references on a mood board, and link the notes you want to keep close.
+2. **Sketch in XDESIGN.** Lay out a page with type, images, and vector shapes before you build it.
+3. **Build in Orion.** Open the project folder, edit the page, and check it in the built-in preview. Keep the brief open next to the code as you work.
+
+### Jump to a tool without closing your work
+
+Click the Dock’s search icon or press **⌘K** to open Studio’s Spotlight. Search for an app, file, or command. For example, type `XDesign` and choose **Open XDesign** while your brief and code stay open behind it.
+
+![Studio Spotlight showing Open XDesign as the first result, with the sample project windows visible behind it](media/studio-spotlight.webp)
+
+[Watch the Orion Studio teaser (34 seconds)](https://orion.orionterminal.app/#film) · [More about the Studio desktop](https://orionterminal.app/#about-more)
 
 ## Orion
 
@@ -60,6 +82,6 @@ The public [Orion Studio Plugin SDK](https://github.com/chakra3301/OrionStudio-S
 
 ## Availability
 
-- **Can I download the apps?** The standalone sites currently list the apps as **Coming soon**. Check the individual sites for updates. This repo does not host installers.
+- **Can I download the apps?** Studio and the standalone apps are listed as **Coming soon**. Check their sites for updates. This repo does not host installers.
 - **Is Orion Studio open source?** No. This is the public product page; the Studio app source is private. The plugin SDK is separate and public.
 - **Where can I follow along?** Visit the [Orion Studio website](https://orionterminal.app/) or follow [@Orion_terminal](https://x.com/Orion_terminal) for updates.
